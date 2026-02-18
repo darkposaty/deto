@@ -1,0 +1,7 @@
+{
+  "name": "BARK – AI Menu Analyzer & Smart Assistant",
+  "description": "A premium SaaS-style application that extracts menu items from images, generates AI descriptions, and provides a smart assistant for recommendations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
